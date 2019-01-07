@@ -1,4 +1,4 @@
-# US Census Income band prediction
+# US Census Income band prediction - UOC Práctica 2
 
 ## Descripción - Práctica 2
 
